@@ -96,17 +96,17 @@ This notebook is a practical guide to building a full ADMET modeling pipeline wi
 
 
 # Getting Started
-1. Clone this repository, then change to the appropriate directory:
+1. Clone this repository:
 
 ```bash
 git clone git@github.com:OpenADMET/openadmet-demos.git
-cd openadmet-demos/conda-envs/
+cd openadmet-demos
 ```
 
-2. Create a `conda` environment containing the requirements from that directory
+2. Create a `conda` environment from the environment file at the repository root:
 
 ```bash
-conda env create -n openadmet -f openadmet_demos.yaml
+conda env create -f environment.yml
 ```
 
 3. Activate the environment
